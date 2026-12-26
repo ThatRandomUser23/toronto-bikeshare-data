@@ -1,7 +1,7 @@
 # Toronto Bike Share station snapshots
 
-One Parquet file with the state of every Bike Share Toronto station at every snapshot we have, refreshed daily
-(about 04:30 Toronto time). `SUMMARY.txt` gives the row count, time range and date of the last refresh.
+One Parquet file with the state of every Bike Share Toronto station at every snapshot we have.
+**Updates paused; data to 26 December 2026.** `SUMMARY.txt` gives the row count, time range and date of the last refresh.
 
 ```python
 import pandas as pd
